@@ -19,7 +19,7 @@ I'm busy with blender and other building yards at the moment, so I decided to pu
 that "unready" code. It's ready enough to enjoy stereoscopics.
 We need to have one repository for the project, so I didn't fork.
 
-There are modifications in
+There are modifications in (including tidied up indentations mixes from the past)
 
 * .[./trunc/src/celestia/celestiacore.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.cpp)
 * [./trunc/src/celestia/celestiacore.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.h)
@@ -83,6 +83,9 @@ Check the md5sum, do NOT run as root ... you know.
 
 
 As already mentioned, stereoscopic views are working with a known little weakness on travelling _through_ far distances.
+***
+[[https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/cel_stereofrustum.png]]
+***
 This is at least a proof of concept on how to modify the engines roof, to have stereoscopic view, even for head mounted displays later on.
 We don't loose FPS, 'cause the magic is called interlacing. For having realtime stereoscopics on different projection types 
 there is IMHO no other reasonably place than the core itself. For rendering videos I'll implement that thing
