@@ -8,19 +8,23 @@ on how to build (and install).
 Another good place is the reborn celestia forum
 http://celestiaproject.net/forum/
 
+And the fastest way
+[IRC](irc://irc.freenode.net/#celestia)
+[IRC2](irc://irc.freenode.net/#celestia-g2)
+***
 ## About this
 This repository just holds my modifications
-for stereoscopics, so you may test or improve them.
+for stereoscopics, so you may test and help to improve them.
 I'm busy with blender and other building yards at the moment, so I decided to publish
 that "unready" code. It's ready enough to enjoy stereoscopics.
 We need to have one repository for the project, so I didn't fork.
 
 There are modifications in
 
-* .trunc/src/celestia/celestiacore.cpp
-* .trunc/src/celestia/celestiacore.h
-* .trunc/src/celengine/axisarrow.cpp
-* .trunc/src/celengine/render.cpp
+* .[./trunc/src/celestia/celestiacore.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.cpp)
+* [./trunc/src/celestia/celestiacore.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.h)
+* [./trunc/src/celengine/axisarrow.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celengine/axisarrow.cpp)
+* [./trunc/src/celengine/render.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celengine/render.cpp)
 
 You'd need these 4 files from here copied to your
 local clone path from [celestia-g2](https://gitub.com/bgodard/celestia-g2)
@@ -30,33 +34,27 @@ Since autotools are broken with celestia (on Linux wtf!) at all, you'll need
 qmake before make. I'll take a look at the arising compiler warnings later on, too.
 
 ## Update (7/2015 10/2016)
-For now we've a stereo class, and a small dockable qt widget
-for stereo settings, so we could easily tinker around with more
-values belonging to stereoscopics. I don't know if we need to
-have updated UI values from core-values, maybe we could skip the shifted
-"core-keys" later on.
+For now we've a stereo class, and a small dockable qt widget for stereo settings, so we could easily tinker around with more values belonging to stereoscopics. I don't know if we need to have updated UI values from core-values, maybe we could skip the shifted "core-keys" later on.
 
 Marginal note:
-Please don't mess up stereoscopics with virtual reality, only "marketing"
-does that, and they do not know what VR represents at all.
+Please don't mess up stereoscopics with virtual reality, only "marketing" does that, and they do not know what VR represents at all.
 
 For the qtwidget you'll need another 5 files
 the new ones:
-* ./trunc/src/celestia/qt/qtstereosettings.h
-* ./trunc/src/celestia/qt/qtstereosettings.cpp
+* [./trunc/src/celestia/qt/qtstereosettings.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtstereosettings.h)
+* [./trunc/src/celestia/qt/qtstereosettings.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtstereosettings.cpp)
 
 the updated (just to include the widget):
-
-* ./trunc/src/celestia/qt/qtappwin.h
-* ./trunc/src/celestia/qt/qtappwin.cpp
+* [./trunc/src/celestia/qt/qtappwin.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtappwin.h)
+* [./trunc/src/celestia/qt/qtappwin.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtappwin.cpp)
 
 And the patched pro-file celestia.pro (qmake)
 
-* ./trunc/celestia.pro
+* [./trunc/celestia.pro](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/celestia.pro)
 
-and last but not least a "new" splash image which is more compatible with 1bit alpha channeling
+and last but not least a "new" splash image which is a bit (scnr) more compatible with 1bit alpha channeling
 
-* ./trunc/splash-g2.png
+* [./trunc/splash-g2.png](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/splash-g2.png)
 
 ***
 
@@ -66,7 +64,7 @@ so you could easily see over what I've done in terms of stereoscopics.
 If you want to push pixels within splash-g2.png,
 please take a look in 
 
-./splash
+[./splash](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/splash)
 
 which includes the newer splash.png gimp sources.
 
@@ -78,28 +76,28 @@ copy celestia_stereo_x86_64.bin into there and just run it.
 You'll need the ./trunc/splash-g2.png within celestia installation path as well.
 Check the md5sum, do NOT run as root ... you know.
 
-./bin
-
+* [celestia_stereo_x86_64.bin](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/celestia_stereo_x86_64.bin)
+* [md5sum](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/md5sum)
 
 ***
 
 
 As already mentioned, stereoscopic views are working with a known little weakness on travelling _through_ far distances.
-This is a proof of concept on how to modify the engines roof, to have stereoscopic view, even for head mounted displays later on.
+This is at least a proof of concept on how to modify the engines roof, to have stereoscopic view, even for head mounted displays later on.
 We don't loose FPS, 'cause the magic is called interlacing. For having realtime stereoscopics on different projection types 
 there is IMHO no other reasonably place than the core itself. For rendering videos I'll implement that thing
 without interlacing, so the videos become more smooth.
 Doing steroscopics with LUA is possible as well, but we need to be near to hardware
-for shutters hmd and whatever comes up in the future.
+for shutters hmd and whatever comes up in the future. 
 I'll contribute more on this issue, but I don't own a hmd yet, I'm waiting
 for "quadbuffering", and I need a period of time to be in the code again,
 there are several things to do, and I've some other ideas which we could implement.
 
 So there are many of you like me who want celestia to be continued, let's say celestia
 took a well-earned rest ;-). The forum has been reborn, so there are only milestones on the
-way.
+way now.
 At least good software is never "ready" or perfect, and I am pretty sure, we will
-continue this brilliant project. Of course!
+continue this brilliant project. Of course! The only relevant thing is good teamplay.
 
 Essentially my modifications will work on any platform, maybe there are issues which I can't expect 
 without testing.
