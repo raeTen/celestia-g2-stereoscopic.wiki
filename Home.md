@@ -27,9 +27,11 @@ There are modifications in (including tidied up indentations mixes from the past
 You'd need these 4 files from here copied to your
 local clone path from [celestia-g2](https://gitub.com/bgodard/celestia-g2)
 and compile it (again). Download as zip (or clone it via git).
-The patched files are working with the origin svn repository trunc as well.
+The patched files are working with the [origin svn repository trunc](https://svn.code.sf.net/p/celestia/code/trunk/celestia/) as well.
 Since autotools are broken with celestia (on Linux wtf!) at all, you'll need
 qmake before make. I'll pay particular attention to the arising compiler warnings later on, too.
+So at the moment we only can build celestia with qt UI, which might be the way along with the
+glut UI in future. 
 
 ## Update (7/2015 10/2016)
 For now we've a stereo class, and a small dockable qt widget for stereo settings, so we could easily tinker around with more values belonging to stereoscopics. I don't know if we need to have updated UI values from core-values, maybe we could skip the shifted "core-keys" later on.
