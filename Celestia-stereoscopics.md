@@ -4,8 +4,7 @@
 Please first refer to https://github.com/bgodard/celestia-g2
 on how to build (and install).
 
-Another good place is the reborn celestia forum
-http://celestiaproject.net/forum/
+Another good _(the best for sure)_ place is the [reborn celestia forum](http://celestiaproject.net/forum/) _(thank you very much indeed_)
 
 And the fastest way
 [IRC](irc://irc.freenode.net/#celestia)
@@ -20,7 +19,7 @@ We need to have one repository for the project, so I didn't fork.
 
 There are modifications in (including tidied up indentations mixes from the past)
 
-* .[./trunc/src/celestia/celestiacore.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.cpp)
+* [./trunc/src/celestia/celestiacore.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.cpp)`
 * [./trunc/src/celestia/celestiacore.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/celestiacore.h)
 * [./trunc/src/celengine/axisarrow.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celengine/axisarrow.cpp)
 * [./trunc/src/celengine/render.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celengine/render.cpp)
@@ -30,7 +29,7 @@ local clone path from [celestia-g2](https://gitub.com/bgodard/celestia-g2)
 and compile it (again). Download as zip (or clone it via git).
 The patched files are working with the origin svn repository trunc as well.
 Since autotools are broken with celestia (on Linux wtf!) at all, you'll need
-qmake before make. I'll take a look at the arising compiler warnings later on, too.
+qmake before make. I'll pay particular attention to the arising compiler warnings later on, too.
 
 ## Update (7/2015 10/2016)
 For now we've a stereo class, and a small dockable qt widget for stereo settings, so we could easily tinker around with more values belonging to stereoscopics. I don't know if we need to have updated UI values from core-values, maybe we could skip the shifted "core-keys" later on.
@@ -38,8 +37,7 @@ For now we've a stereo class, and a small dockable qt widget for stereo settings
 Marginal note:
 Please don't mess up stereoscopics with virtual reality, only "marketing" does that, and they do not know what VR represents at all.
 
-For the qtwidget you'll need another 5 files
-the new ones:
+For the qtwidget you'll need another 5 files, two new ones:
 * [./trunc/src/celestia/qt/qtstereosettings.h](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtstereosettings.h)
 * [./trunc/src/celestia/qt/qtstereosettings.cpp](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/src/celestia/qt/qtstereosettings.cpp)
 
@@ -69,10 +67,10 @@ which includes the newer splash.png gimp sources.
 
 ***
 
-Besides from development you might use my linux 64bit binary, which should
+Besides from development you might use my Linux 64bit built, which should
 also work within a 1.6.x installation. Find the installed celestia binary
 copy celestia_stereo_x86_64.bin into there and just run it.
-You'll need the ./trunc/splash-g2.png within celestia installation path as well.
+Putting `./trunc/splash-g2.png` into celestia installation path is recommended as well.
 Check the md5sum, do NOT run as root ... you know.
 
 * [celestia_stereo_x86_64.bin](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/celestia_stereo_x86_64.bin)
