@@ -63,7 +63,9 @@ please take a look in
 
 [./splash](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/splash)
 
-which includes the newer splash.png gimp sources.
+or what it looks like for now with different kind of desktop rendering:
+
+[Splash Image](https://github.com/raeTen/celestia-g2-stereoscopic/wiki/Splash)
 
 ***
 
@@ -242,7 +244,7 @@ OR within celestia importer would be very nice. I don't have a clue
 in detail yet, so helping out with this is very very much aapreciated.
 If anyone has got a copycat "cmod-exporter".py for blender (2.4 <) -
 please make it public again, it was linked within the original forum,
-which is still down :-/
+~~which is still down :-/~~
 Porting that to blender 2.7.x > should be the easiest way.
 
 
