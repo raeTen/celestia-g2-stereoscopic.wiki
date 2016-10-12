@@ -1,6 +1,5 @@
-Welcome to the celestia-g2-stereoscopic wiki!
-[[https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/splash-g2.png]]
-
+[[https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/trunc/splash-g2_sm.png]]
+***
 # celestia-g2-stereoscopic
 Please first refer to https://github.com/bgodard/celestia-g2
 on how to build (and install).
