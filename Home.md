@@ -83,7 +83,7 @@ As already mentioned, stereoscopic views are working with a known little weaknes
 ***
 [[https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/cel_stereofrustum.png]]
 ***
-This is at least a proof of concept on how to modify the engines roof, to have stereoscopic view, even for head mounted displays later on.
+This is at least a proof of concept on how to modify the engine's roof, to have stereoscopic view, even for head mounted displays later on.
 We don't loose FPS, 'cause the magic is called interlacing. For having realtime stereoscopics on different projection types 
 there is IMHO no other reasonably place than the core itself. For rendering videos I'll implement that thing
 without interlacing, so the videos become more smooth.
