@@ -4,7 +4,7 @@
 Please first refer to https://github.com/bgodard/celestia-g2
 on how to build (and install).
 
-Another good _(the best for sure)_ place is the [reborn celestia forum](http://celestiaproject.net/forum/) _(thank you very much indeed_)
+Another good _(the best for sure)_ place is the [reborn celestia forum](http://celestiaproject.net/forum/) _(thank you very much indeed!_)
 
 And the fastest way
 [IRC](irc://irc.freenode.net/#celestia)
@@ -26,12 +26,12 @@ There are modifications in (including tidied up indentations mixes from the past
 
 You'd need these 4 files from here copied to your
 local clone path from [celestia-g2](https://gitub.com/bgodard/celestia-g2)
-and compile it (again). Download as zip (or clone it via git).
+and compile it (`qmake make ...`). Download ./trunc path (or clone it via git).
 The patched files are working with the [origin svn repository trunc](https://svn.code.sf.net/p/celestia/code/trunk/celestia/) as well.
-Since autotools are broken with celestia (on Linux wtf!) at all, you'll need
+Since autotools are broken with celestia (on Linux **wtf**!) at all, you'll need
 `qmake` before `make`. We should pay particular attention to the arising compiler warnings later on, too.
 So at the moment we only can build celestia with qt UI, which might be the way along with the
-glut UI in future. 
+glut UI in future. Personally I recommend to have the glut UI included. The others might be flagged unsupported until there are developers showing involvement.
 
 ## Update (7/2015 10/2016)
 For now we've a stereo class, and a small dockable qt widget for stereo settings, so we could easily tinker around with more values belonging to stereoscopics. I don't know if we need to have updated UI values from core-values, maybe we could skip the shifted "core-keys" later on.
@@ -71,16 +71,16 @@ or what it looks like for now with different kind of desktop rendering:
 
 ***
 
-Besides from development you might use my Linux 64bit built, which should
-also work within a 1.6.x installation. Find the installed `celestia` binary
+Besides from development you might use my personal Linux 64bit built, which should
+also work within a 1.6.x installation. Find the installed `celestia` binary,
 copy `celestia_stereo_x86_64.bin` into there and just run it.
 Putting `./trunc/splash-g2.png` into celestia's installation path is recommended as well.
 Check the md5sum, do NOT run as root ... you know.
 
 And I think you'll need [cspice](https://en.wikibooks.org/wiki/Celestia/Development/Qt4#NAIF_SPICE)
 
-Additionally I don't want to distribute binaries at all, so don't ask me for especially with relation to other OS than Linux-Distributions. As others already mentioned, we need developer and maintainer for that.
-Simply I cannot build things on the other platforms.
+Additionally I don't want to distribute binaries at all, so please don't ask me for, especially with relation to other OS than Linux-Distributions. As others already mentioned, we need developer and maintainer for that.
+I just cannot build things on the other platforms, simple as that.
 
 * [celestia_stereo_x86_64.bin](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/celestia_stereo_x86_64.bin)
 * [md5sum](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/md5sum)
