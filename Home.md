@@ -72,10 +72,15 @@ or what it looks like for now with different kind of desktop rendering:
 ***
 
 Besides from development you might use my Linux 64bit built, which should
-also work within a 1.6.x installation. Find the installed celestia binary
-copy celestia_stereo_x86_64.bin into there and just run it.
-Putting `./trunc/splash-g2.png` into celestia installation path is recommended as well.
+also work within a 1.6.x installation. Find the installed `celestia` binary
+copy `celestia_stereo_x86_64.bin` into there and just run it.
+Putting `./trunc/splash-g2.png` into celestia's installation path is recommended as well.
 Check the md5sum, do NOT run as root ... you know.
+
+And I think you'll need [cspice](https://en.wikibooks.org/wiki/Celestia/Development/Qt4#NAIF_SPICE)
+
+Additionally I don't want to distribute binaries at all, so don't ask me for especially with relation to other OS than Linux-Distributions. As others already mentioned, we need developer and maintainer for that.
+Simply I cannot build things on the other platforms.
 
 * [celestia_stereo_x86_64.bin](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/celestia_stereo_x86_64.bin)
 * [md5sum](https://github.com/raeTen/celestia-g2-stereoscopic/blob/master/bin/md5sum)
