@@ -72,9 +72,8 @@ or what it looks like for now with different kind of desktop rendering:
 ***
 
 Besides from development you might use my personal Linux 64bit built, which should
-also work within a 1.6.x installation. Find the installed `celestia` binary,
-copy `celestia_stereo_x86_64.bin` into there and just run it.
-Putting `./trunc/splash-g2.png` into celestia's installation path is recommended as well.
+also work within a 1.6.x installation. Find the installed `celestia` binary (`which celestia` might show you /usr/bin/celestia), copy `celestia_stereo_x86_64.bin` into there and just give it a try by executing it.
+Putting `./trunc/splash-g2.png` into celestia's installation path is recommended as well (mostly /usr/share/celestia).
 Check the md5sum, do NOT run as root ... you know.
 
 And I think you'll need [cspice](https://en.wikibooks.org/wiki/Celestia/Development/Qt4#NAIF_SPICE)
