@@ -78,6 +78,7 @@ Putting `./trunc/splash-g2.png` into celestia's installation path is recommended
 Check the md5sum, do NOT run as root ... you know.
 
 And I think you'll need [cspice](https://en.wikibooks.org/wiki/Celestia/Development/Qt4#NAIF_SPICE)
+ installed in /opt/cspice
 
 Additionally I don't want to distribute binaries at all, so please don't ask me for, especially with relation to other OS than Linux-Distributions. As others already mentioned, we need developer and maintainer for that.
 I just cannot build things on the other platforms, simple as that.
@@ -227,7 +228,7 @@ with the chunks according to material/transparency, and that already happens whi
 importing to blender, but i don't know yet for sure. That worked in the past
 didn't it?
 
-No one to blame for, that holy shit (pardon) is just sophisticated matter.
+Nobody to blame for, that holy shit (pardon) is just sophisticated matter.
 Unfortunately 3ds is still proprietary, but "well known" over the years.
 Even with its doslike limitations it would be sufficient for cel things.
 They have "max" these days, they won't hurt themselves to make
